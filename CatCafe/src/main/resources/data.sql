@@ -121,11 +121,11 @@ VALUES (
     NULL
   );
 INSERT IGNORE INTO `assise` (`id`, `capacite`, `complet`)
-VALUES (1, 2, 0),
-  (2, 3, 1),
+VALUES (1, 6, 0),
+  (2, 2, 1),
   (3, 4, 0),
-  (4, 6, 1),
-  (5, 6, 0),
+  (4, 2, 1),
+  (5, 4, 0),
   (6, 8, 0);
 INSERT IGNORE INTO `articles` (
     `type_article`,
